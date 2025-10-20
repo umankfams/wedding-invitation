@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "user-avatar",
+      "description": "User avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1710974481447-fb001ad9ad5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXJzb24lMjBmYWNlfGVufDB8fHx8MTc2MDg1NDQyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person face"
+    },
+    {
+      "id": "support-avatar",
+      "description": "Support avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1674557330116-749f5a7b574c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxoZWFkc2V0JTIwc3VwcG9ydHxlbnwwfHx8fDE3NjA4NzYwODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "headset support"
+    },
+    {
+      "id": "logo",
+      "description": "Inveet.id logo",
+      "imageUrl": "https://images.unsplash.com/photo-1613191662892-ff0f975fe033?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsZXR0ZXIlMjBpJTIwbG9nb3xlbnwwfHx8fDE3NjA5Mzg4OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter i logo"
+    }
+  ]
 }

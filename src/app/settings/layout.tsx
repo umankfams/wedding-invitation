@@ -1,6 +1,9 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Icons } from "@/components/icons";
+import { AppSidebar } from "@/components/layout/AppSidebar";
+import { Header } from "@/components/layout/Header";
+import { SidebarProvider, SidebarInset } from "@/components/ui/sidebar";
 
 export default function SettingsLayout({
   children,
@@ -8,14 +11,22 @@ export default function SettingsLayout({
   children: React.ReactNode;
 }) {
   return (
-    <div className="p-4 sm:p-6 lg:p-8">
-      <Button asChild variant="outline" className="mb-4">
-        <Link href="/">
-          <Icons.chevronRight className="mr-2 -scale-x-100" />
-          Kembali
-        </Link>
-      </Button>
-      {children}
-    </div>
+    <SidebarProvider>
+      <AppSidebar />
+      <div className="flex flex-col w-full">
+        <Header />
+        <SidebarInset>
+          <div className="p-4 sm:p-6 lg:p-8">
+              <Button asChild variant="outline" className="mb-4">
+                <Link href="/home">
+                  <Icons.chevronRight className="mr-2 -scale-x-100" />
+                  Kembali ke Beranda
+                </Link>
+              </Button>
+            {children}
+          </div>
+        </SidebarInset>
+      </div>
+    </SidebarProvider>
   );
 }

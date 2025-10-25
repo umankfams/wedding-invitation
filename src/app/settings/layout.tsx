@@ -18,9 +18,9 @@ export default function SettingsLayout({
         <SidebarInset>
           <div className="p-4 sm:p-6 lg:p-8">
               <Button asChild variant="outline" className="mb-4">
-                <Link href="/home">
+                <Link href="/settings">
                   <Icons.chevronRight className="mr-2 -scale-x-100" />
-                  Kembali ke Beranda
+                  Kembali ke Pengaturan
                 </Link>
               </Button>
             {children}

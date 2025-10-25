@@ -1,13 +1,14 @@
+
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 
-export default function ThumbnailWhatsappPage() {
+export default function AmplopDigitalPage() {
   return (
     <Card>
       <CardHeader>
-        <CardTitle>Pengaturan Thumbnail Whatsapp</CardTitle>
+        <CardTitle>Pengaturan Amplop Digital</CardTitle>
       </CardHeader>
       <CardContent>
-        <p>Form untuk pengaturan thumbnail whatsapp akan ada di sini.</p>
+        <p>Form untuk pengaturan amplop digital akan ada di sini.</p>
       </CardContent>
     </Card>
   );

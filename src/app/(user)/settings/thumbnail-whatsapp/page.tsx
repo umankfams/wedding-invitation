@@ -1,13 +1,14 @@
+
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 
-export default function ProkesPage() {
+export default function ThumbnailWhatsappPage() {
   return (
     <Card>
       <CardHeader>
-        <CardTitle>Pengaturan Prokes</CardTitle>
+        <CardTitle>Pengaturan Thumbnail Whatsapp</CardTitle>
       </CardHeader>
       <CardContent>
-        <p>Form untuk pengaturan prokes akan ada di sini.</p>
+        <p>Form untuk pengaturan thumbnail whatsapp akan ada di sini.</p>
       </CardContent>
     </Card>
   );

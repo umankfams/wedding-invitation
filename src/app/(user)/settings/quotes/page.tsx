@@ -1,13 +1,14 @@
+
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 
-export default function LiveStreamingPage() {
+export default function QuotesPage() {
   return (
     <Card>
       <CardHeader>
-        <CardTitle>Pengaturan Live Streaming</CardTitle>
+        <CardTitle>Pengaturan Quotes</CardTitle>
       </CardHeader>
       <CardContent>
-        <p>Form untuk pengaturan live streaming akan ada di sini.</p>
+        <p>Form untuk pengaturan quotes akan ada di sini.</p>
       </CardContent>
     </Card>
   );

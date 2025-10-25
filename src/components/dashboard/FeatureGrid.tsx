@@ -1,3 +1,4 @@
+
 import Link from 'next/link';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
@@ -12,6 +13,7 @@ interface Feature {
 }
 
 const features: Feature[] = [
+  { title: "Profile", icon: Icons.user, href: "/settings/profile" },
   { title: "Mempelai", icon: Icons.brideGroom, href: "/settings/mempelai" },
   { title: "Lokasi & Waktu", icon: Icons.location, href: "/settings/lokasi-waktu", isNew: true },
   { title: "Desain", icon: Icons.design, href: "/settings/desain" },

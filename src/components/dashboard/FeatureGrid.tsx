@@ -12,17 +12,17 @@ interface Feature {
 }
 
 const features: Feature[] = [
-  { title: "Mempelai", icon: Icons.brideGroom, href: "#" },
-  { title: "Lokasi & Waktu", icon: Icons.location, href: "#", isNew: true },
-  { title: "Desain", icon: Icons.design, href: "#" },
-  { title: "Judul", icon: Icons.title, href: "#" },
-  { title: "Musik", icon: Icons.music, href: "#" },
-  { title: "Prokes", icon: Icons.prokes, href: "#" },
-  { title: "Quotes", icon: Icons.quotes, href: "#" },
-  { title: "Live Streaming", icon: Icons.livestream, href: "#" },
-  { title: "Invitation Popup", icon: Icons.popup, href: "#", isNew: true },
-  { title: "Amplop Digital", icon: Icons.wallet, href: "#" },
-  { title: "Thumbnail Whatsapp", icon: Icons.whatsappThumbnail, href: "#" },
+  { title: "Mempelai", icon: Icons.brideGroom, href: "/settings/mempelai" },
+  { title: "Lokasi & Waktu", icon: Icons.location, href: "/settings/lokasi-waktu", isNew: true },
+  { title: "Desain", icon: Icons.design, href: "/settings/desain" },
+  { title: "Judul", icon: Icons.title, href: "/settings/judul" },
+  { title: "Musik", icon: Icons.music, href: "/settings/musik" },
+  { title: "Prokes", icon: Icons.prokes, href: "/settings/prokes" },
+  { title: "Quotes", icon: Icons.quotes, href: "/settings/quotes" },
+  { title: "Live Streaming", icon: Icons.livestream, href: "/settings/live-streaming" },
+  { title: "Invitation Popup", icon: Icons.popup, href: "/settings/invitation-popup", isNew: true },
+  { title: "Amplop Digital", icon: Icons.wallet, href: "/settings/amplop-digital" },
+  { title: "Thumbnail Whatsapp", icon: Icons.whatsappThumbnail, href: "/settings/thumbnail-whatsapp" },
   { title: "Notifikasi", icon: Icons.notification, href: "#" },
 ];
 

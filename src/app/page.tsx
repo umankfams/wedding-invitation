@@ -22,15 +22,15 @@ export default function Home() {
             <div className="container text-sm text-muted-foreground flex flex-col sm:flex-row justify-between items-center gap-2">
                 <p>
                     © 2019 - 2024
-                    <a className="ml-1 hover:text-primary" href="https://inveet.id/" target="_blank" rel="noopener noreferrer">
-                        Inveet.id
+                    <a className="ml-1 hover:text-primary" href="https://invite.umank.id/" target="_blank" rel="noopener noreferrer">
+                        Invited.id
                     </a>
                     , All rights Reserved
                 </p>
                 <p>
                     Made with<span className="text-red-500 mx-1">❤️</span> by
-                    <a className="ml-1 hover:text-primary" href="https://instagram.com/diastaufik" target="_blank" rel="noopener noreferrer">
-                        Dias Taufik Rahman
+                    <a className="ml-1 hover:text-primary" href="https://instagram.com/umank_creative" target="_blank" rel="noopener noreferrer">
+                        Umank Creative
                     </a>
                 </p>
             </div>

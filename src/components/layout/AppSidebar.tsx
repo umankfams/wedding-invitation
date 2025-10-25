@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -15,7 +16,7 @@ import { cn } from "@/lib/utils";
 
 const menuItems = [
   { href: "/home", label: "Beranda", icon: Icons.home },
-  { href: "/", label: "Pengaturan", icon: Icons.settings },
+  { href: "/settings/mempelai", label: "Pengaturan", icon: Icons.settings, matchStartsWith: "/settings" },
   { href: "/gifts", label: "Amplop Masuk", icon: Icons.shoppingBag },
   { href: "/upgrade", label: "Upgrade Undangan", icon: Icons.shoppingCart },
   { href: "/feedback", label: "Kirim Masukan", icon: Icons.feedback },
@@ -23,6 +24,13 @@ const menuItems = [
 
 export function AppSidebar() {
   const pathname = usePathname();
+
+  const isActive = (href: string, matchStartsWith?: string) => {
+    if (matchStartsWith) {
+      return pathname.startsWith(matchStartsWith);
+    }
+    return pathname === href;
+  };
 
   return (
     <Sidebar collapsible="icon">
@@ -40,7 +48,7 @@ export function AppSidebar() {
             <SidebarMenuItem key={item.href}>
               <SidebarMenuButton
                 asChild
-                isActive={pathname === item.href}
+                isActive={isActive(item.href, item.matchStartsWith)}
                 tooltip={{ children: item.label, side: "right" }}
                 className="justify-start"
               >

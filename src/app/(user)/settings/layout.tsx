@@ -14,7 +14,9 @@ export default function SettingsLayout({
       <div className="flex flex-col w-full">
         <Header />
         <SidebarInset>
-          {children}
+          <div className="p-4 sm:p-6 lg:p-8">
+            {children}
+          </div>
         </SidebarInset>
       </div>
     </SidebarProvider>

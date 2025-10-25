@@ -1,22 +1,7 @@
 
-import { SidebarProvider, SidebarInset } from "@/components/ui/sidebar";
-import { AppSidebar } from "@/components/layout/AppSidebar";
-import { Header } from "@/components/layout/Header";
+import { redirect } from 'next/navigation';
 
-export default function HomeLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
-  return (
-    <SidebarProvider>
-      <AppSidebar />
-      <div className="flex flex-col w-full">
-        <Header />
-        <SidebarInset>
-          {children}
-        </SidebarInset>
-      </div>
-    </SidebarProvider>
-  );
+export default function HomeLayout() {
+    redirect('/home/dashboard');
+    return null;
 }

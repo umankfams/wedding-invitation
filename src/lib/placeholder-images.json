@@ -89,6 +89,12 @@
       "description": "Gatsby Glamour Theme",
       "imageUrl": "https://images.unsplash.com/photo-1654714044324-c678a540aa15?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Z2F0c2J5JTIwZ2xhbW91cnxlbnwwfHx8fDE3NjEzNTk2NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "gatsby glamour"
+    },
+    {
+      "id": "wedding-illustration",
+      "description": "Wedding Illustration",
+      "imageUrl": "https://images.unsplash.com/photo-1758080158958-a9443ab8d72a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3ZWRkaW5nJTIwaWxsdXN0cmF0aW9ufGVufDB8fHx8MTc2MTM2NDU0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wedding illustration"
     }
   ]
 }

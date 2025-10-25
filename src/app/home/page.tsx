@@ -1,5 +1,4 @@
 
-
 'use client';
 
 import Link from 'next/link';
@@ -24,15 +23,6 @@ const events = [
     wishesCountEnabled: false,
     link: 'https://ccggcj.inveet.id/'
   },
-  // {
-  //   id: "evt-2",
-  //   bride: "Rina",
-  //   groom: "Budi",
-  //   date: "12 September 2024",
-  //   status: "Draft",
-  //   template: "Modern Minimalist",
-  //   templateImageId: "modern-minimalist",
-  // },
 ];
 
 const StatCard = ({ title, value, icon, actionLink, actionText }: { title: string, value?: string | number, icon: React.ReactNode, actionLink?: string, actionText?: string }) => (
@@ -118,3 +108,7 @@ export default function BerandaPage() {
                 <p className="mt-4 text-muted-foreground">Anda belum memiliki undangan.</p>
             </CardContent>
         </Card>
+      )}
+    </div>
+  );
+}

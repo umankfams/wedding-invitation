@@ -17,6 +17,78 @@
       "description": "Inveet.id logo",
       "imageUrl": "https://images.unsplash.com/photo-1613191662892-ff0f975fe033?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsZXR0ZXIlMjBpJTIwbG9nb3xlbnwwfHx8fDE3NjA5Mzg4OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "letter i logo"
+    },
+    {
+      "id": "elegant-floral",
+      "description": "Elegant Floral Theme",
+      "imageUrl": "https://images.unsplash.com/photo-1698849071904-090feee32e73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxlbGVnYW50JTIwZmxvcmFsfGVufDB8fHx8MTc2MTM1OTY3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "elegant floral"
+    },
+    {
+      "id": "modern-minimalist",
+      "description": "Modern Minimalist Theme",
+      "imageUrl": "https://images.unsplash.com/photo-1664813953289-7c3350f040e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBtaW5pbWFsaXN0fGVufDB8fHx8MTc2MTM1OTY3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern minimalist"
+    },
+    {
+      "id": "rustic-charm",
+      "description": "Rustic Charm Theme",
+      "imageUrl": "https://images.unsplash.com/photo-1731432916860-e3559da2c1fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxydXN0aWMlMjBjaGFybXxlbnwwfHx8fDE3NjEzNTk2NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rustic charm"
+    },
+    {
+      "id": "vintage-classic",
+      "description": "Vintage Classic Theme",
+      "imageUrl": "https://images.unsplash.com/photo-1597338659434-dc2d4fe085e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx2aW50YWdlJTIwY2xhc3NpY3xlbnwwfHx8fDE3NjEzNTk2NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage classic"
+    },
+    {
+      "id": "bohemian-dream",
+      "description": "Bohemian Dream Theme",
+      "imageUrl": "https://images.unsplash.com/photo-1511424187101-2aaa60069357?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxib2hlbWlhbiUyMGRyZWFtfGVufDB8fHx8MTc2MTM1OTY3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bohemian dream"
+    },
+    {
+      "id": "tropical-paradise",
+      "description": "Tropical Paradise Theme",
+      "imageUrl": "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0cm9waWNhbCUyMHBhcmFkaXNlfGVufDB8fHx8MTc2MTM1OTY3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tropical paradise"
+    },
+    {
+      "id": "art-deco",
+      "description": "Art Deco Theme",
+      "imageUrl": "https://images.unsplash.com/photo-1617126481205-cdf29da03b41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhcnQlMjBkZWNvfGVufDB8fHx8MTc2MTI4NTAzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "art deco"
+    },
+    {
+      "id": "nautical-navy",
+      "description": "Nautical Navy Theme",
+      "imageUrl": "https://images.unsplash.com/photo-1609496009563-39b97d65d249?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxuYXV0aWNhbCUyMG5hdnl8ZW58MHx8fHwxNzYxMzU5NjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nautical navy"
+    },
+    {
+      "id": "garden-party",
+      "description": "Garden Party Theme",
+      "imageUrl": "https://images.unsplash.com/photo-1425421598808-4a22ce59cc97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnYXJkZW4lMjBwYXJ0eXxlbnwwfHx8fDE3NjEzNTk2NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "garden party"
+    },
+    {
+      "id": "fairytale-romance",
+      "description": "Fairytale Romance Theme",
+      "imageUrl": "https://images.unsplash.com/photo-1576347154928-cab98485e6f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmYWlyeXRhbGUlMjByb21hbmNlfGVufDB8fHx8MTc2MTM1OTY3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fairytale romance"
+    },
+    {
+      "id": "urban-chic",
+      "description": "Urban Chic Theme",
+      "imageUrl": "https://images.unsplash.com/photo-1751399566413-3d277b396534?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx1cmJhbiUyMGNoaWN8ZW58MHx8fHwxNzYxMzU5NjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "urban chic"
+    },
+    {
+      "id": "gatsby-glamour",
+      "description": "Gatsby Glamour Theme",
+      "imageUrl": "https://images.unsplash.com/photo-1654714044324-c678a540aa15?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Z2F0c2J5JTIwZ2xhbW91cnxlbnwwfHx8fDE3NjEzNTk2NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gatsby glamour"
     }
   ]
 }

@@ -7,7 +7,6 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Avatar, AvatarFallback } from '@/components/ui/avatar';
 import { Separator } from '@/components/ui/separator';
-import { Home, Heart, Calendar, Gift, BookOpen, Music, Pause, Play, Clapperboard } from 'lucide-react';
 import { Icons } from '@/components/icons';
 
 const CountdownUnit = ({ value, label }: { value: string; label: string }) => (
@@ -90,7 +89,7 @@ export default function InvitationPage() {
                     <h2 className="font-serif text-4xl my-2 text-primary">Nuna & Rafi</h2>
                     <p className="text-muted-foreground mt-4 mb-8">Anda diundang untuk hadir dalam acara pernikahan Kami.</p>
                     <Button onClick={() => setIsPopupOpen(false)} className="w-full" size="lg">
-                        <Heart className="mr-2 h-4 w-4" />
+                        <Icons.heart className="mr-2 h-4 w-4" />
                         Buka Undangan
                     </Button>
                 </CardContent>
@@ -174,7 +173,7 @@ export default function InvitationPage() {
         <div className="text-center max-w-md mx-auto px-4">
             <Card className="bg-white/90 backdrop-blur-sm border-stone-300 shadow-lg">
                 <CardContent className="p-8 flex flex-col items-center">
-                    <Clapperboard className="w-16 h-16 text-rose-400 mb-4" />
+                    <Icons.livestream className="w-16 h-16 text-rose-400 mb-4" />
                     <h2 className="font-serif text-4xl text-stone-800 mb-2">Live Streaming</h2>
                     <p className="text-stone-500 mb-6">Hadiri acara kami secara virtual melalui tautan di bawah ini.</p>
                     <Button className="bg-[#4a4a6a] hover:bg-[#3e3e57] text-white">Kunjungi Live Streaming</Button>
@@ -220,14 +219,14 @@ export default function InvitationPage() {
       <footer className="sticky bottom-4 w-full z-50">
         <div className="flex justify-center">
             <div className="bg-[#4a4a6a] text-white rounded-full shadow-lg flex items-center gap-4 px-4 py-2">
-                <Button variant="ghost" size="icon" className="rounded-full hover:bg-white/20"><Home className="w-5 h-5" /></Button>
-                <Button variant="ghost" size="icon" className="rounded-full hover:bg-white/20"><Heart className="w-5 h-5" /></Button>
-                <Button variant="ghost" size="icon" className="rounded-full hover:bg-white/20"><Calendar className="w-5 h-5" /></Button>
-                <Button variant="ghost" size="icon" className="rounded-full hover:bg-white/20"><Gift className="w-5 h-5" /></Button>
-                <Button variant="ghost" size="icon" className="rounded-full hover:bg-white/20"><BookOpen className="w-5 h-5" /></Button>
+                <Button variant="ghost" size="icon" className="rounded-full hover:bg-white/20"><Icons.home className="w-5 h-5" /></Button>
+                <Button variant="ghost" size="icon" className="rounded-full hover:bg-white/20"><Icons.heart className="w-5 h-5" /></Button>
+                <Button variant="ghost" size="icon" className="rounded-full hover:bg-white/20"><Icons.calendar className="w-5 h-5" /></Button>
+                <Button variant="ghost" size="icon" className="rounded-full hover:bg-white/20"><Icons.gift className="w-5 h-5" /></Button>
+                <Button variant="ghost" size="icon" className="rounded-full hover:bg-white/20"><Icons.bookOpen className="w-5 h-5" /></Button>
                 <Separator orientation="vertical" className="h-6 bg-white/30" />
                 <Button onClick={() => setIsPlaying(!isPlaying)} variant="ghost" size="icon" className="rounded-full hover:bg-white/20">
-                    {isPlaying ? <Pause className="w-5 h-5" /> : <Play className="w-5 h-5" />}
+                    {isPlaying ? <Icons.pause className="w-5 h-5" /> : <Icons.playIcon className="w-5 h-5" />}
                 </Button>
             </div>
         </div>
@@ -235,3 +234,5 @@ export default function InvitationPage() {
     </div>
   );
 }
+
+    

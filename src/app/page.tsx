@@ -7,7 +7,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Avatar, AvatarFallback } from '@/components/ui/avatar';
 import { Separator } from '@/components/ui/separator';
-import { Home, Heart, Calendar, Gift, BookOpen, Music, Pause, Play, Clapperboard, MailHeart } from 'lucide-react';
+import { Home, Heart, Calendar, Gift, BookOpen, Music, Pause, Play, Clapperboard } from 'lucide-react';
 import { Icons } from '@/components/icons';
 
 const CountdownUnit = ({ value, label }: { value: string; label: string }) => (
@@ -83,7 +83,7 @@ export default function InvitationPage() {
                 <CardContent className="p-0">
                     <div className="mb-6 flex justify-center">
                       <div className="relative p-4 rounded-full bg-rose-50 border border-rose-100">
-                        <MailHeart className="w-12 h-12 text-primary" />
+                        <Icons.mailHeart className="w-12 h-12 text-primary" />
                       </div>
                     </div>
                     <p className="text-muted-foreground text-sm tracking-wider">Undangan Pernikahan</p>

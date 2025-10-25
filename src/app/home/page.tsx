@@ -21,7 +21,7 @@ const events = [
     visitors: 2,
     guestCountEnabled: false,
     wishesCountEnabled: false,
-    link: 'https://ccggcj.inveet.id/'
+    link: 'nuna-rafi'
   },
 ];
 
@@ -71,10 +71,10 @@ export default function BerandaPage() {
                     {weddingIllustration && <Image src={weddingIllustration.imageUrl} alt="Wedding Illustration" width={300} height={200} className="mx-auto mb-4" data-ai-hint={weddingIllustration.imageHint} />}
                     <h2 className="text-2xl font-bold font-headline">Undangan Pernikahan {mainEvent.bride} &amp; {mainEvent.groom}</h2>
                     <p className="text-muted-foreground my-4">
-                        Gunakan menu <Link href="/" className="font-bold text-primary hover:underline">Pengaturan</Link> untuk melihat link undangan, merubah informasi dasar, lokasi, tema dan lainnya.
+                        Gunakan menu <Link href="/settings" className="font-bold text-primary hover:underline">Pengaturan</Link> untuk melihat link undangan, merubah informasi dasar, lokasi, tema dan lainnya.
                     </p>
                     <Button asChild variant="outline">
-                        <Link href={mainEvent.link} target='_blank'>
+                        <Link href={`/${mainEvent.link}`} target='_blank'>
                             <ExternalLink className='mr-2 h-4 w-4' />
                             Lihat Undangan
                         </Link>

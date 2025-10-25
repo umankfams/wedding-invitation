@@ -1,3 +1,4 @@
+
 'use client';
 
 import {
@@ -13,10 +14,12 @@ import { useToast } from "@/hooks/use-toast";
 
 export function WeddingInfoCard() {
   const { toast } = useToast();
+  const weddingLink = "nuna-rafi";
+  const fullLink = `https://${weddingLink}.inveet.id`;
+
 
   const copyToClipboard = () => {
-    const link = "https://ccggcj.inveet.id";
-    navigator.clipboard.writeText(link);
+    navigator.clipboard.writeText(fullLink);
     toast({
       title: "Berhasil disalin!",
       description: "Link undangan telah disalin ke clipboard.",
@@ -28,9 +31,9 @@ export function WeddingInfoCard() {
       <div className="grid grid-cols-1 lg:grid-cols-2">
         <div className="p-6">
           <h1 className="text-3xl font-bold font-headline text-foreground">sacvsa & asvfas</h1>
-          <Link href="https://ccggcj.inveet.id/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors my-2">
+          <Link href={`/${weddingLink}`} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors my-2">
             <Icons.link className="h-4 w-4" />
-            <span>https://ccggcj.inveet.id</span>
+            <span>{fullLink}</span>
           </Link>
           <div className="flex gap-2 mt-4">
             <Button asChild size="sm">

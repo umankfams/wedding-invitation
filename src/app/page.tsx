@@ -7,7 +7,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Avatar, AvatarFallback } from '@/components/ui/avatar';
 import { Separator } from '@/components/ui/separator';
-import { Home, Heart, Calendar, Gift, BookOpen, Music, Pause, Play, Clapperboard } from 'lucide-react';
+import { Home, Heart, Calendar, Gift, BookOpen, Music, Pause, Play, Clapperboard, MailHeart } from 'lucide-react';
 import { Icons } from '@/components/icons';
 
 const CountdownUnit = ({ value, label }: { value: string; label: string }) => (
@@ -36,6 +36,7 @@ const GuestBookEntry = ({ initial, name, message }: { initial: string; name: str
 
 export default function InvitationPage() {
     const [isPlaying, setIsPlaying] = useState(false);
+    const [isPopupOpen, setIsPopupOpen] = useState(true);
     const [timeLeft, setTimeLeft] = useState({
         days: '00',
         hours: '00',
@@ -76,6 +77,27 @@ export default function InvitationPage() {
   return (
     <div className="bg-[#FAF6F3] text-stone-700 font-sans min-h-screen">
       
+      {isPopupOpen && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-gray-900 bg-opacity-70 backdrop-blur-sm">
+            <Card className="w-full max-w-sm text-center p-8 m-4">
+                <CardContent className="p-0">
+                    <div className="mb-6 flex justify-center">
+                      <div className="relative p-4 rounded-full bg-rose-50 border border-rose-100">
+                        <MailHeart className="w-12 h-12 text-primary" />
+                      </div>
+                    </div>
+                    <p className="text-muted-foreground text-sm tracking-wider">Undangan Pernikahan</p>
+                    <h2 className="font-serif text-4xl my-2 text-primary">Nuna & Rafi</h2>
+                    <p className="text-muted-foreground mt-4 mb-8">Anda diundang untuk hadir dalam acara pernikahan Kami.</p>
+                    <Button onClick={() => setIsPopupOpen(false)} className="w-full" size="lg">
+                        <Heart className="mr-2 h-4 w-4" />
+                        Buka Undangan
+                    </Button>
+                </CardContent>
+            </Card>
+        </div>
+      )}
+
       {/* Hero Section */}
       <section className="h-screen bg-[#5D5D5D] flex flex-col items-center justify-center text-white relative overflow-hidden">
         <div className="absolute inset-0 bg-black/20"></div>

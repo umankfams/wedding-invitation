@@ -16,7 +16,7 @@ import { cn } from "@/lib/utils";
 
 const menuItems = [
   { href: "/home", label: "Beranda", icon: Icons.home },
-  { href: "/settings/mempelai", label: "Pengaturan", icon: Icons.settings, matchStartsWith: "/settings" },
+  { href: "/settings", label: "Pengaturan", icon: Icons.settings, matchStartsWith: "/settings" },
   { href: "/gifts", label: "Amplop Masuk", icon: Icons.shoppingBag },
   { href: "/upgrade", label: "Upgrade Undangan", icon: Icons.shoppingCart },
   { href: "/feedback", label: "Kirim Masukan", icon: Icons.feedback },

@@ -7,7 +7,6 @@ import { Button } from "@/components/ui/button";
 import { PlusCircle, ArrowRight, ExternalLink, Activity, Users, Mail } from "lucide-react";
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { Icons } from '@/components/icons';
 
 const events = [
   {
@@ -101,9 +100,11 @@ export default function BerandaPage() {
       ) : (
          <Card className="flex flex-col items-center justify-center border-2 border-dashed bg-muted/50 hover:bg-muted/75 transition-colors h-96">
             <CardContent className="p-6 text-center">
-                <Button variant="ghost" className="h-auto p-4 flex flex-col items-center justify-center gap-2">
+              <Button variant="ghost" className="h-auto p-4 flex flex-col items-center justify-center gap-2" asChild>
+                  <Link href="/home">
                     <PlusCircle className="h-10 w-10 text-muted-foreground" />
                     <span className="text-muted-foreground font-semibold">Buat Undangan Baru</span>
+                  </Link>
                 </Button>
                 <p className="mt-4 text-muted-foreground">Anda belum memiliki undangan.</p>
             </CardContent>

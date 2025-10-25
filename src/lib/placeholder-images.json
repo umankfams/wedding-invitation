@@ -95,6 +95,66 @@
       "description": "Wedding Illustration",
       "imageUrl": "https://images.unsplash.com/photo-1758080158958-a9443ab8d72a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3ZWRkaW5nJTIwaWxsdXN0cmF0aW9ufGVufDB8fHx8MTc2MTM2NDU0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "wedding illustration"
+    },
+    {
+      "id": "hero-devices",
+      "description": "Hero image with devices",
+      "imageUrl": "https://images.unsplash.com/photo-1702479744031-2bf1f4bdfd8b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhcHAlMjBkZXZpY2VzfGVufDB8fHx8MTc2MTQwMTE1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "app devices"
+    },
+    {
+      "id": "elegant-floral-phone",
+      "description": "Elegant floral theme on phone",
+      "imageUrl": "https://images.unsplash.com/photo-1713163336653-cc1f038e7722?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZWxlZ2FudCUyMGZsb3JhbHxlbnwwfHx8fDE3NjEzNTk2NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "elegant floral"
+    },
+    {
+      "id": "rustic-charm-phone",
+      "description": "Rustic charm theme on phone",
+      "imageUrl": "https://images.unsplash.com/photo-1729710443817-b6b943641d7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxydXN0aWMlMjBjaGFybXxlbnwwfHx8fDE3NjEzNTk2NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rustic charm"
+    },
+    {
+      "id": "modern-minimalist-phone",
+      "description": "Modern minimalist theme on phone",
+      "imageUrl": "https://images.unsplash.com/photo-1633807422423-05410d114d61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBtaW5pbWFsaXN0fGVufDB8fHx8MTc2MTM1OTY3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern minimalist"
+    },
+    {
+      "id": "bohemian-dream-phone",
+      "description": "Bohemian dream theme on phone",
+      "imageUrl": "https://images.unsplash.com/photo-1511424187101-2aaa60069357?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxib2hlbWlhbiUyMGRyZWFtfGVufDB8fHx8MTc2MTM1OTY3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bohemian dream"
+    },
+    {
+      "id": "vintage-classic-phone",
+      "description": "Vintage classic theme on phone",
+      "imageUrl": "https://images.unsplash.com/photo-1505725329462-307694918f3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2aW50YWdlJTIwY2xhc3NpY3xlbnwwfHx8fDE3NjEzNTk2NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage classic"
+    },
+    {
+      "id": "gatsby-glamour-phone",
+      "description": "Gatsby glamour theme on phone",
+      "imageUrl": "https://images.unsplash.com/photo-1654714044324-c678a540aa15?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Z2F0c2J5JTIwZ2xhbW91cnxlbnwwfHx8fDE3NjEzNTk2NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gatsby glamour"
+    },
+    {
+      "id": "testimonial-avatar-1",
+      "description": "Testimonial avatar 1",
+      "imageUrl": "https://images.unsplash.com/photo-1608145640433-937abd82a4e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb3VwbGUlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjEzNzQ1MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "couple portrait"
+    },
+    {
+      "id": "testimonial-avatar-2",
+      "description": "Testimonial avatar 2",
+      "imageUrl": "https://images.unsplash.com/photo-1687119157032-639b85c7bc70?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c21pbGluZyUyMGNvdXBsZXxlbnwwfHx8fDE3NjEzMzA1Njl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smiling couple"
+    },
+    {
+      "id": "testimonial-avatar-3",
+      "description": "Testimonial avatar 3",
+      "imageUrl": "https://images.unsplash.com/photo-1501901609772-df0848060b33?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoYXBweSUyMGNvdXBsZXxlbnwwfHx8fDE3NjEzNTg5NDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy couple"
     }
   ]
 }

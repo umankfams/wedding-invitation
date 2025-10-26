@@ -10,10 +10,10 @@ const features = [
   { name: "Amplop Digital", diamond: true, silver: true },
   { name: "Countdown Acara", diamond: true, silver: true },
   { name: "Custom Sub-Domain", diamond: true, silver: true },
-  { name: "Buku Tamu", diamond: true, silver: false },
-  { name: "Galeri Foto", diamond: true, silver: false },
-  { name: "Undangan Dengan Nama Tamu", diamond: true, silver: false },
-  { name: "Template share ke Whatsapp", diamond: true, silver: false },
+  { name: "Buku Tamu", diamond: true, silver: true },
+  { name: "Galeri Foto", diamond: true, silver: true },
+  { name: "Undangan Dengan Nama Tamu", diamond: true, silver: true },
+  { name: "Template share ke Whatsapp", diamond: true, silver: true },
   { name: "Background Music", diamond: true, silver: true },
 ];
 
@@ -94,3 +94,4 @@ export default function UpgradePage() {
     </div>
   );
 }
+

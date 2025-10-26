@@ -18,11 +18,13 @@ export function WeddingInfoCard({ invitationId, title, currentPackage }: { invit
 
 
   const copyToClipboard = () => {
-    navigator.clipboard.writeText(fullLink);
-    toast({
-      title: "Berhasil disalin!",
-      description: "Link undangan telah disalin ke clipboard.",
-    });
+    if (typeof navigator !== 'undefined') {
+        navigator.clipboard.writeText(fullLink);
+        toast({
+        title: "Berhasil disalin!",
+        description: "Link undangan telah disalin ke clipboard.",
+        });
+    }
   }
 
   return (
@@ -37,12 +39,12 @@ export function WeddingInfoCard({ invitationId, title, currentPackage }: { invit
           <div className="flex gap-2 mt-4">
             <Button asChild size="sm">
                 <Link href={`/user/invitations/${invitationId}/settings/mempelai`}>
-                    <Icons.edit className="mr-2" />
+                    <Icons.edit className="mr-2 h-4 w-4" />
                     Ubah
                 </Link>
             </Button>
             <Button variant="outline" size="sm" onClick={copyToClipboard}>
-                <Icons.copy className="mr-2" />
+                <Icons.copy className="mr-2 h-4 w-4" />
                 Salin link
             </Button>
           </div>
@@ -69,7 +71,7 @@ export function WeddingInfoCard({ invitationId, title, currentPackage }: { invit
                     <span className="font-medium">Pengunjung</span>
                 </div>
                 <Button variant="outline" size="sm">
-                    <Icons.refresh className="mr-2" />
+                    <Icons.refresh className="mr-2 h-4 w-4" />
                     Reset
                 </Button>
             </li>

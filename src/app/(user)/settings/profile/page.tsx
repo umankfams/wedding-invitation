@@ -1,64 +1,53 @@
 
 'use client';
 
-import { useRef, useState } from 'react';
-import Image from 'next/image';
-import { Card, CardHeader, CardTitle, CardContent, CardFooter } from "@/components/ui/card";
-import { Label } from "@/components/ui/label";
-import { Input } from "@/components/ui/input";
+import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Upload, ChevronRight } from 'lucide-react';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { Camera } from "lucide-react";
 
 export default function ProfilePage() {
-  const userAvatar = PlaceHolderImages.find((img) => img.id === "user-avatar");
-  const [profileImage, setProfileImage] = useState<string>(userAvatar?.imageUrl || '/male.svg');
-  const imageRef = useRef<HTMLInputElement>(null);
+    const userAvatar = PlaceHolderImages.find((p) => p.id === 'user-avatar');
 
-  const handleImageChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0];
-    if (file) {
-      const reader = new FileReader();
-      reader.onload = (event) => {
-        if(event.target?.result) {
-          setProfileImage(event.target.result as string);
-        }
-      };
-      reader.readAsDataURL(file);
-    }
-  };
-
-  return (
-    <form className="space-y-6">
+    return (
         <Card>
             <CardHeader>
-                <CardTitle>Pengaturan Profile</CardTitle>
+                <CardTitle>Profil Pengguna</CardTitle>
+                <CardDescription>Perbarui informasi profil dan gambar Anda.</CardDescription>
             </CardHeader>
             <CardContent className="space-y-6">
-                 <div className="flex items-center gap-4">
-                    <Image src={profileImage} alt="User profile" width={80} height={80} className="rounded-full" data-ai-hint="person face" />
+                <div className="flex items-center gap-6">
+                    <div className="relative">
+                        <Avatar className="h-24 w-24">
+                             {userAvatar && <AvatarImage src={userAvatar.imageUrl} alt="User Avatar" data-ai-hint={userAvatar.imageHint} />}
+                            <AvatarFallback>LH</AvatarFallback>
+                        </Avatar>
+                        <Button size="icon" variant="outline" className="absolute -bottom-2 -right-2 rounded-full h-8 w-8 bg-background">
+                            <Camera className="h-4 w-4" />
+                            <span className="sr-only">Change picture</span>
+                        </Button>
+                    </div>
                     <div>
-                    <Button type="button" onClick={() => imageRef.current?.click()}>
-                        <Upload className="mr-2 h-4 w-4" />
-                        Pilih Foto
-                    </Button>
-                    <input ref={imageRef} type="file" hidden accept="image/*" onChange={handleImageChange} />
-                    <p className="text-xs text-muted-foreground mt-2">JPG, PNG. Maks 2MB.</p>
+                         <p className="text-sm text-muted-foreground">Klik ikon kamera untuk mengubah foto profil Anda. Ukuran yang disarankan 200x200 piksel.</p>
                     </div>
                 </div>
 
                 <div className="space-y-2">
                     <Label htmlFor="name">Nama Lengkap</Label>
-                    <Input id="name" placeholder="Nama Lengkap..." defaultValue="Luqmanul Hakeem" required />
+                    <Input id="name" defaultValue="Luqmanul Hakeem" />
                 </div>
+                 <div className="space-y-2">
+                    <Label htmlFor="email">Email</Label>
+                    <Input id="email" type="email" defaultValue="luqman@example.com" disabled />
+                </div>
+
             </CardContent>
-            <CardFooter>
-                <Button type="submit" className="w-full md:w-auto ml-auto">
-                    Simpan
-                    <ChevronRight className="ml-2 h-4 w-4" />
-                </Button>
+            <CardFooter className="border-t pt-6">
+                <Button>Simpan Perubahan</Button>
             </CardFooter>
         </Card>
-    </form>
-  );
+    );
 }

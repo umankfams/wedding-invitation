@@ -1,7 +1,8 @@
 
 'use client';
 
-import { useRef, useState } from "react";
+import { useRef, useState, useMemo } from "react";
+import { useParams } from 'next/navigation';
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -14,6 +15,9 @@ import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
+import nunaRafiData from '@/data/nuna-rafi.json';
+import adiFitriData from '@/data/adi-fitri.json';
+import budiSariData from '@/data/budi-sari.json';
 
 type Design = {
   id: string;
@@ -28,6 +32,13 @@ const designTemplates: Design[] = [
   { id: 'rustic-charm', name: "Rustic Charm", image: "rustic-charm", imageHint: "rustic charm" },
   { id: 'modern-minimalist', name: "Modern Minimalist", image: "modern-minimalist", imageHint: "modern minimalist", isPremium: true },
 ];
+
+const invitationsData: Record<string, any> = {
+    'nuna-rafi': nunaRafiData,
+    'adi-fitri': adiFitriData,
+    'budi-sari': budiSariData,
+};
+
 
 const SettingSwitch = ({ id, label, description, defaultChecked }: { id: string, label: string, description: string, defaultChecked?: boolean }) => (
     <div className="flex items-center justify-between py-3">
@@ -58,7 +69,14 @@ const SettingSelect = ({ id, label, description, children, defaultValue }: { id:
 
 
 export default function DesainPage() {
-  const [selectedDesign, setSelectedDesign] = useState('elegant-floral');
+  const params = useParams();
+  const invitationId = params.invitationId as string;
+
+  const invitation = useMemo(() => {
+    return invitationsData[invitationId] || nunaRafiData;
+  }, [invitationId]);
+  
+  const [selectedDesign, setSelectedDesign] = useState(invitation.templateId);
   const [coverImage, setCoverImage] = useState<string>('https://placehold.co/100x100/e2e8f0/e2e8f0');
   const coverImageRef = useRef<HTMLInputElement>(null);
 
@@ -200,3 +218,5 @@ export default function DesainPage() {
     </div>
   );
 }
+
+    

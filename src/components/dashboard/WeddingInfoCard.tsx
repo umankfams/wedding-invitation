@@ -12,6 +12,7 @@ import { Label } from "@/components/ui/label";
 import { Icons } from "@/components/icons";
 import Link from 'next/link';
 import { useToast } from "@/hooks/use-toast";
+import { EditLinkDialog } from './EditLinkDialog';
 
 export function WeddingInfoCard({ invitationId, title, currentPackage }: { invitationId: string; title: string; currentPackage: string; }) {
   const { toast } = useToast();
@@ -37,16 +38,19 @@ export function WeddingInfoCard({ invitationId, title, currentPackage }: { invit
     <Card className="mb-6 overflow-hidden bg-card">
       <div className="grid grid-cols-1 lg:grid-cols-2">
         <div className="p-6">
-          <h1 className="text-3xl font-bold font-headline text-foreground">{title}</h1>
+          <div className="flex items-center gap-4">
+            <h1 className="text-3xl font-bold font-headline text-foreground">{title}</h1>
+            <EditLinkDialog invitationId={invitationId} />
+          </div>
           <Link href={`/${invitationId}`} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors my-2">
             <Icons.link className="h-4 w-4" />
             <span>{fullLink}</span>
           </Link>
           <div className="flex gap-2 mt-4">
-            <Button asChild size="sm">
+             <Button asChild size="sm">
                 <Link href={`/user/invitations/${invitationId}/settings/mempelai`}>
                     <Icons.edit className="mr-2 h-4 w-4" />
-                    Ubah
+                    Ubah Data
                 </Link>
             </Button>
             <Button variant="outline" size="sm" onClick={copyToClipboard} disabled={!fullLink}>

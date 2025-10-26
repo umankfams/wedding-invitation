@@ -1,3 +1,4 @@
+
 # Firebase Studio
 
 This is a NextJS starter in Firebase Studio.
@@ -10,24 +11,24 @@ To get started, take a look at src/app/page.tsx.
 - `/`: Landing page for visitors.
 - `/[slug]`: Public wedding invitation page (e.g., `/nuna-rafi`).
 
-### User Dashboard (role: user)
-- `/home`: Main dashboard for logged-in users.
-- `/upgrade`: Page to upgrade subscription packages.
-- `/settings`: Main settings dashboard.
-  - `/settings/profile`: User profile management.
-  - `/settings/mempelai`: Couple's information.
-  - `/settings/lokasi-waktu`: Event location and time.
-  - `/settings/desain`: Invitation design selection.
-  - `/settings/judul`: Section titles customization.
-  - `/settings/musik`: Background music selection.
-  - `/settings/prokes`: Health protocol information.
-  - `/settings/quotes`: Wedding quotes.
-  - `/settings/live-streaming`: Live streaming setup.
-  - `/settings/invitation-popup`: Invitation popup customization.
-  - `/settings/amplop-digital`: Digital gift setup.
-  - `/settings/thumbnail-whatsapp`: WhatsApp share thumbnail.
+### User Dashboard
+- `/user/home`: Main dashboard for logged-in users.
+- `/user/upgrade`: Page to upgrade subscription packages.
+- `/user/settings`: Main settings dashboard.
+  - `/user/settings/profile`: User profile management.
+  - `/user/settings/mempelai`: Couple's information.
+  - `/user/settings/lokasi-waktu`: Event location and time.
+  - `/user/settings/desain`: Invitation design selection.
+  - `/user/settings/judul`: Section titles customization.
+  - `/user/settings/musik`: Background music selection.
+  - `/user/settings/prokes`: Health protocol information.
+  - `/user/settings/quotes`: Wedding quotes.
+  - `/user/settings/live-streaming`: Live streaming setup.
+  - `/user/settings/invitation-popup`: Invitation popup customization.
+  - `/user/settings/amplop-digital`: Digital gift setup.
+  - `/user/settings/thumbnail-whatsapp`: WhatsApp share thumbnail.
 
-### Admin Panel (role: admin)
+### Admin Panel
 - `/admin`: Main admin dashboard.
 - `/admin/users`: User management.
 - `/admin/templates`: Invitation template management.

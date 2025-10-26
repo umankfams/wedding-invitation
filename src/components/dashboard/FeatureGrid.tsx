@@ -13,18 +13,18 @@ interface Feature {
 }
 
 const features: Feature[] = [
-  { title: "Profile", icon: Icons.user, href: "/settings/profile" },
-  { title: "Mempelai", icon: Icons.brideGroom, href: "/settings/mempelai" },
-  { title: "Lokasi & Waktu", icon: Icons.location, href: "/settings/lokasi-waktu", isNew: true },
-  { title: "Desain", icon: Icons.design, href: "/settings/desain" },
-  { title: "Judul", icon: Icons.title, href: "/settings/judul" },
-  { title: "Musik", icon: Icons.music, href: "/settings/musik" },
-  { title: "Prokes", icon: Icons.prokes, href: "/settings/prokes" },
-  { title: "Quotes", icon: Icons.quotes, href: "/settings/quotes" },
-  { title: "Live Streaming", icon: Icons.livestream, href: "/settings/live-streaming" },
-  { title: "Invitation Popup", icon: Icons.popup, href: "/settings/invitation-popup", isNew: true },
-  { title: "Amplop Digital", icon: Icons.wallet, href: "/settings/amplop-digital" },
-  { title: "Thumbnail Whatsapp", icon: Icons.whatsappThumbnail, href: "/settings/thumbnail-whatsapp" },
+  { title: "Profile", icon: Icons.user, href: "/user/settings/profile" },
+  { title: "Mempelai", icon: Icons.brideGroom, href: "/user/settings/mempelai" },
+  { title: "Lokasi & Waktu", icon: Icons.location, href: "/user/settings/lokasi-waktu", isNew: true },
+  { title: "Desain", icon: Icons.design, href: "/user/settings/desain" },
+  { title: "Judul", icon: Icons.title, href: "/user/settings/judul" },
+  { title: "Musik", icon: Icons.music, href: "/user/settings/musik" },
+  { title: "Prokes", icon: Icons.prokes, href: "/user/settings/prokes" },
+  { title: "Quotes", icon: Icons.quotes, href: "/user/settings/quotes" },
+  { title: "Live Streaming", icon: Icons.livestream, href: "/user/settings/live-streaming" },
+  { title: "Invitation Popup", icon: Icons.popup, href: "/user/settings/invitation-popup", isNew: true },
+  { title: "Amplop Digital", icon: Icons.wallet, href: "/user/settings/amplop-digital" },
+  { title: "Thumbnail Whatsapp", icon: Icons.whatsappThumbnail, href: "/user/settings/thumbnail-whatsapp" },
   { title: "Notifikasi", icon: Icons.notification, href: "#" },
 ];
 

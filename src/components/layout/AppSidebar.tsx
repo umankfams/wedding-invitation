@@ -15,11 +15,11 @@ import { Icons } from "@/components/icons";
 import { cn } from "@/lib/utils";
 
 const menuItems = [
-  { href: "/home", label: "Beranda", icon: Icons.home },
-  { href: "/settings", label: "Pengaturan", icon: Icons.settings, matchStartsWith: "/settings" },
-  { href: "/gifts", label: "Amplop Masuk", icon: Icons.shoppingBag },
-  { href: "/upgrade", label: "Upgrade Undangan", icon: Icons.shoppingCart },
-  { href: "/feedback", label: "Kirim Masukan", icon: Icons.feedback },
+  { href: "/user/home", label: "Beranda", icon: Icons.home },
+  { href: "/user/settings", label: "Pengaturan", icon: Icons.settings, matchStartsWith: "/user/settings" },
+  { href: "/user/gifts", label: "Amplop Masuk", icon: Icons.shoppingBag },
+  { href: "/user/upgrade", label: "Upgrade Undangan", icon: Icons.shoppingCart },
+  { href: "/user/feedback", label: "Kirim Masukan", icon: Icons.feedback },
 ];
 
 export function AppSidebar() {

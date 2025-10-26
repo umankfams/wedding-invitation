@@ -45,7 +45,7 @@ const UserNav = () => {
         </DropdownMenuItem>
         <DropdownMenuSeparator />
         <DropdownMenuItem asChild>
-          <Link href="/settings/profile">
+          <Link href="/user/settings/profile">
             <Icons.user className="mr-2 h-4 w-4" />
             <span>Profile</span>
           </Link>

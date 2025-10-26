@@ -48,7 +48,7 @@ export default function UpgradePage() {
                 <Table>
                 <TableHeader>
                     <TableRow>
-                    <TableHead>Fitur</TableHead>
+                    <TableHead className="w-[40%]">Fitur</TableHead>
                     {packages.map((pkg) => (
                         <TableHead key={pkg.name} className="text-center font-bold">{pkg.name.toUpperCase()}</TableHead>
                     ))}
@@ -58,11 +58,15 @@ export default function UpgradePage() {
                     {features.map((feature) => (
                     <TableRow key={feature.name}>
                         <TableCell className="font-medium">{feature.name}</TableCell>
-                        <TableCell className="text-center flex justify-center">
-                        <FeatureCheck included={feature.diamond} />
+                        <TableCell className="text-center">
+                            <div className="flex justify-center">
+                                <FeatureCheck included={feature.diamond} />
+                            </div>
                         </TableCell>
-                        <TableCell className="text-center flex justify-center">
-                        <FeatureCheck included={feature.silver} />
+                        <TableCell className="text-center">
+                             <div className="flex justify-center">
+                                <FeatureCheck included={feature.silver} />
+                            </div>
                         </TableCell>
                     </TableRow>
                     ))}
@@ -95,5 +99,6 @@ export default function UpgradePage() {
     </div>
   );
 }
+
 
 

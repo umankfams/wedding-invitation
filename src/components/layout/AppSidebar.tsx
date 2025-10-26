@@ -16,10 +16,9 @@ import { cn } from "@/lib/utils";
 
 const menuItems = [
   { href: "/user/home", label: "Beranda", icon: Icons.home },
-  { href: "/user/settings", label: "Pengaturan", icon: Icons.settings, matchStartsWith: "/user/settings" },
+  { href: "/user/invitations/nuna-rafi/settings", label: "Pengaturan", icon: Icons.settings, matchStartsWith: "/user/invitations" },
   { href: "/user/gifts", label: "Amplop Masuk", icon: Icons.shoppingBag },
   { href: "/user/upgrade", label: "Upgrade Undangan", icon: Icons.shoppingCart },
-  { href: "/user/feedback", label: "Kirim Masukan", icon: Icons.feedback },
 ];
 
 export function AppSidebar() {

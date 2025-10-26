@@ -12,10 +12,9 @@ import { Icons } from "@/components/icons";
 import Link from 'next/link';
 import { useToast } from "@/hooks/use-toast";
 
-export function WeddingInfoCard() {
+export function WeddingInfoCard({ invitationId, title, currentPackage }: { invitationId: string; title: string; currentPackage: string; }) {
   const { toast } = useToast();
-  const weddingLink = "nuna-rafi";
-  const fullLink = `https://${weddingLink}.inveet.id`;
+  const fullLink = typeof window !== 'undefined' ? `${window.location.origin}/${invitationId}` : '';
 
 
   const copyToClipboard = () => {
@@ -30,14 +29,14 @@ export function WeddingInfoCard() {
     <Card className="mb-6 overflow-hidden bg-card">
       <div className="grid grid-cols-1 lg:grid-cols-2">
         <div className="p-6">
-          <h1 className="text-3xl font-bold font-headline text-foreground">sacvsa & asvfas</h1>
-          <Link href={`/${weddingLink}`} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors my-2">
+          <h1 className="text-3xl font-bold font-headline text-foreground">{title}</h1>
+          <Link href={`/${invitationId}`} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors my-2">
             <Icons.link className="h-4 w-4" />
             <span>{fullLink}</span>
           </Link>
           <div className="flex gap-2 mt-4">
             <Button asChild size="sm">
-                <Link href="#">
+                <Link href={`/user/invitations/${invitationId}/settings/mempelai`}>
                     <Icons.edit className="mr-2" />
                     Ubah
                 </Link>
@@ -55,7 +54,7 @@ export function WeddingInfoCard() {
                     <Icons.package className="h-5 w-5" />
                     <span className="font-medium">Paket Aktif</span>
                 </div>
-                <Badge variant="default" className="font-bold">Paket Bronze</Badge>
+                <Badge variant="default" className="font-bold">Paket {currentPackage}</Badge>
             </li>
              <li className="flex justify-between items-center text-muted-foreground">
                 <div className="flex items-center gap-3">

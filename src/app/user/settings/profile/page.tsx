@@ -1,54 +1,80 @@
-
-
 'use client';
 
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
+import {
+  Card,
+} from "@/components/ui/card"
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
+import { Badge } from "@/components/ui/badge";
+import { Switch } from "@/components/ui/switch";
 import { Label } from "@/components/ui/label";
-import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { Camera } from "lucide-react";
+import { Icons } from "@/components/icons";
+import Link from 'next/link';
+import { useToast } from "@/hooks/use-toast";
 
-export default function ProfilePage() {
-    const userAvatar = PlaceHolderImages.find((p) => p.id === 'user-avatar');
+export function WeddingInfoCard({ invitationId, title, currentPackage }: { invitationId: string; title: string; currentPackage: string; }) {
+  const { toast } = useToast();
+  const fullLink = typeof window !== 'undefined' ? `${window.location.origin}/${invitationId}` : '';
 
-    return (
-        <Card>
-            <CardHeader>
-                <CardTitle>Profil Pengguna</CardTitle>
-                <CardDescription>Perbarui informasi profil dan gambar Anda.</CardDescription>
-            </CardHeader>
-            <CardContent className="space-y-6">
-                <div className="flex items-center gap-6">
-                    <div className="relative">
-                        <Avatar className="h-24 w-24">
-                             {userAvatar && <AvatarImage src={userAvatar.imageUrl} alt="User Avatar" data-ai-hint={userAvatar.imageHint} />}
-                            <AvatarFallback>LH</AvatarFallback>
-                        </Avatar>
-                        <Button size="icon" variant="outline" className="absolute -bottom-2 -right-2 rounded-full h-8 w-8 bg-background">
-                            <Camera className="h-4 w-4" />
-                            <span className="sr-only">Change picture</span>
-                        </Button>
-                    </div>
-                    <div>
-                         <p className="text-sm text-muted-foreground">Klik ikon kamera untuk mengubah foto profil Anda. Ukuran yang disarankan 200x200 piksel.</p>
-                    </div>
+
+  const copyToClipboard = () => {
+    navigator.clipboard.writeText(fullLink);
+    toast({
+      title: "Berhasil disalin!",
+      description: "Link undangan telah disalin ke clipboard.",
+    });
+  }
+
+  return (
+    <Card className="mb-6 overflow-hidden bg-card">
+      <div className="grid grid-cols-1 lg:grid-cols-2">
+        <div className="p-6">
+          <h1 className="text-3xl font-bold font-headline text-foreground">{title}</h1>
+          <Link href={`/${invitationId}`} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors my-2">
+            <Icons.link className="h-4 w-4" />
+            <span>{fullLink}</span>
+          </Link>
+          <div className="flex gap-2 mt-4">
+            <Button asChild size="sm">
+                <Link href={`/user/invitations/${invitationId}/settings/mempelai`}>
+                    <Icons.edit className="mr-2" />
+                    Ubah
+                </Link>
+            </Button>
+            <Button variant="outline" size="sm" onClick={copyToClipboard}>
+                <Icons.copy className="mr-2" />
+                Salin link
+            </Button>
+          </div>
+        </div>
+        <div className="p-6 border-t lg:border-t-0 lg:border-l border-border">
+          <ul className="space-y-4">
+            <li className="flex justify-between items-center text-muted-foreground">
+                <div className="flex items-center gap-3">
+                    <Icons.package className="h-5 w-5" />
+                    <span className="font-medium">Paket Aktif</span>
                 </div>
-
-                <div className="space-y-2">
-                    <Label htmlFor="name">Nama Lengkap</Label>
-                    <Input id="name" defaultValue="Luqmanul Hakeem" />
+                <Badge variant="default" className="font-bold">Paket {currentPackage}</Badge>
+            </li>
+             <li className="flex justify-between items-center text-muted-foreground">
+                <div className="flex items-center gap-3">
+                    <Icons.eye className="h-5 w-5" />
+                    <Label htmlFor="publication" className="font-medium cursor-pointer">Publikasikan</Label>
                 </div>
-                 <div className="space-y-2">
-                    <Label htmlFor="email">Email</Label>
-                    <Input id="email" type="email" defaultValue="luqman@example.com" disabled />
+                <Switch id="publication" defaultChecked />
+            </li>
+             <li className="flex justify-between items-center text-muted-foreground">
+                <div className="flex items-center gap-3">
+                    <Icons.users className="h-5 w-5" />
+                    <span className="font-medium">Pengunjung</span>
                 </div>
-
-            </CardContent>
-            <CardFooter className="border-t pt-6">
-                <Button>Simpan Perubahan</Button>
-            </CardFooter>
-        </Card>
-    );
+                <Button variant="outline" size="sm">
+                    <Icons.refresh className="mr-2" />
+                    Reset
+                </Button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </Card>
+  )
 }

@@ -1,18 +1,19 @@
 
 'use client';
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { Check, Edit, PlusCircle, Trash2 } from "lucide-react";
+import { Check, Edit, PlusCircle, Trash2, Upload } from "lucide-react";
 import { Separator } from "@/components/ui/separator";
 import { Switch } from "@/components/ui/switch";
 import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
+import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 
 type Design = {
   id: string;
@@ -67,9 +68,55 @@ const SettingSelect = ({ id, label, description, children, defaultValue }: { id:
 
 export default function DesainPage() {
   const [selectedDesign, setSelectedDesign] = useState('template-1');
+  const [coverImage, setCoverImage] = useState<string>('https://placehold.co/100x100/e2e8f0/e2e8f0');
+  const coverImageRef = useRef<HTMLInputElement>(null);
+
+  const handleImageChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (file) {
+        const reader = new FileReader();
+        reader.onload = (event) => {
+            if (event.target?.result) {
+                setCoverImage(event.target.result as string);
+            }
+        };
+        reader.readAsDataURL(file);
+    }
+  };
 
   return (
     <div className="space-y-6">
+        <Card>
+            <CardContent className="p-6 space-y-6">
+                 <Alert>
+                    <AlertTitle>Informasi</AlertTitle>
+                    <AlertDescription>
+                        Disarankan untuk melakukan kompresi pada foto yang akan
+                        diunggah, ukuran maksmal per file foto adalah <strong>2MB</strong>
+                    </AlertDescription>
+                </Alert>
+                <div className="flex justify-center">
+                    <div className="flex items-center gap-4">
+                        <Image src={coverImage} id="cover-upload-img" alt="cover image" height="100" width="100" className="rounded-md object-cover" />
+                        <div className="space-y-2">
+                            <div className="flex gap-2">
+                                <Button size="sm" onClick={() => coverImageRef.current?.click()}>
+                                    <Upload className="mr-2 h-4 w-4"/>
+                                    Pilih
+                                </Button>
+                                <Button size="sm" variant="destructive" onClick={() => setCoverImage('https://placehold.co/100x100/e2e8f0/e2e8f0')}>
+                                    <Trash2 className="mr-2 h-4 w-4"/>
+                                    Hapus Cover
+                                </Button>
+                            </div>
+                            <input type="file" id="cover-upload" hidden name="wedding_cover" accept="image/*" ref={coverImageRef} onChange={handleImageChange} />
+                            <p className="text-xs text-muted-foreground">Ekstensi File JPG, PNG, Ukuran Maksimal File 2MB</p>
+                        </div>
+                    </div>
+                </div>
+            </CardContent>
+        </Card>
+
         <Card>
             <CardHeader>
                 <CardTitle>Pilih Desain Undangan</CardTitle>
@@ -86,7 +133,7 @@ export default function DesainPage() {
                             type="radio"
                             name="selected_theme"
                             value={design.id}
-                            className="sr-only" // card-input-element
+                            className="sr-only"
                             checked={isSelected}
                             onChange={() => setSelectedDesign(design.id)}
                         />
@@ -164,4 +211,3 @@ export default function DesainPage() {
     </div>
   );
 }
-

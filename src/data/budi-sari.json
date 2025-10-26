@@ -1,0 +1,23 @@
+
+{
+    "templateId": "modern-minimalist",
+    "couple": {
+        "groom": { "name": "Budi", "parents": "Bapak Joko & Ibu Ani", "photo": "https://picsum.photos/seed/budi/200/200", "photoHint": "man portrait" },
+        "bride": { "name": "Sari", "parents": "Bapak Eko & Ibu Wati", "photo": "https://picsum.photos/seed/sari/200/200", "photoHint": "woman portrait" }
+    },
+    "event": {
+        "date": "Sabtu, 22 Februari 2025",
+        "targetDate": "2025-02-22T19:00:00",
+        "main": {
+            "name": "Wedding Celebration",
+            "time": "Pukul 19:00 - 22:00",
+            "address": "Skylight Lounge, Jl. Sudirman No. 1, Surabaya, Indonesia",
+            "mapImage": "https://picsum.photos/seed/map-surabaya/800/200",
+            "mapImageHint": "city map"
+        }
+    },
+    "guest": "Honorable Guest",
+    "guestBook": [],
+    "giftImage": "https://picsum.photos/seed/present/100/100",
+    "giftImageHint": "present"
+}

@@ -1,0 +1,28 @@
+
+{
+    "templateId": "elegant-floral",
+    "couple": {
+        "groom": { "name": "Rafi", "parents": "Bapak Dolor & Ibu Sit", "photo": "https://picsum.photos/seed/rafi/200/200", "photoHint": "man portrait" },
+        "bride": { "name": "Nuna", "parents": "Bapak Lorem & Ibu Ipsum", "photo": "https://picsum.photos/seed/nuna/200/200", "photoHint": "woman portrait" }
+    },
+    "event": {
+        "date": "Sabtu, 28 Desember 2024",
+        "targetDate": "2024-12-28T11:00:00",
+        "main": {
+            "name": "Resepsi Pernikahan",
+            "time": "Pukul 11:00 - Selesai",
+            "address": "Gedung Serbaguna, Jl. Kebahagiaan No. 123, Jakarta, Indonesia",
+            "mapImage": "https://picsum.photos/seed/map/800/200",
+            "mapImageHint": "city map"
+        }
+    },
+    "guest": "Tamu Undangan",
+    "guestBook": [
+        { "initial": "D", "name": "Dias", "message": "Selamat ya Nuna & Rafi! Semoga samawa." },
+        { "initial": "A", "name": "Andi", "message": "Congrats! Lancar sampai hari H." },
+        { "initial": "S", "name": "Siti", "message": "Barakallah, semoga menjadi keluarga yang sakinah, mawaddah, warahmah." },
+        { "initial": "B", "name": "Budi", "message": "Selamat menempuh hidup baru!" }
+    ],
+    "giftImage": "https://picsum.photos/seed/envelope/100/100",
+    "giftImageHint": "wedding gift"
+}

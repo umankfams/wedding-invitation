@@ -1,0 +1,26 @@
+
+{
+    "templateId": "rustic-charm",
+    "couple": {
+        "groom": { "name": "Adi", "parents": "Bapak Ahmad & Ibu Siti", "photo": "https://picsum.photos/seed/adi/200/200", "photoHint": "man portrait" },
+        "bride": { "name": "Fitri", "parents": "Bapak Budi & Ibu Wati", "photo": "https://picsum.photos/seed/fitri/200/200", "photoHint": "woman portrait" }
+    },
+    "event": {
+        "date": "Minggu, 12 Januari 2025",
+        "targetDate": "2025-01-12T10:00:00",
+        "main": {
+            "name": "Akad & Resepsi",
+            "time": "Pukul 10:00 - 14:00",
+            "address": "The Grand Ballroom, Jl. Merdeka No. 45, Bandung, Indonesia",
+            "mapImage": "https://picsum.photos/seed/map-bandung/800/200",
+            "mapImageHint": "city map"
+        }
+    },
+    "guest": "Sahabat & Keluarga",
+    "guestBook": [
+        { "initial": "R", "name": "Rina", "message": "Selamat berbahagia, Adi & Fitri!" },
+        { "initial": "E", "name": "Eko", "message": "Semoga menjadi pasangan yang abadi. Selamat!" }
+    ],
+    "giftImage": "https://picsum.photos/seed/gift-box/100/100",
+    "giftImageHint": "gift box"
+}

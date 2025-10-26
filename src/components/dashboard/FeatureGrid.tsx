@@ -19,6 +19,7 @@ const features: Feature[] = [
   { title: "Profile", icon: Icons.user, href: "/profile" },
   { title: "Mempelai", icon: Icons.brideGroom, href: "/mempelai" },
   { title: "Lokasi & Waktu", icon: Icons.location, href: "/lokasi-waktu", isNew: true },
+  { title: "Daftar Tamu", icon: Icons.users, href: "/guest-list", isNew: true },
   { title: "Desain", icon: Icons.design, href: "/desain" },
   { title: "Judul", icon: Icons.title, href: "/judul" },
   { title: "Musik", icon: Icons.music, href: "/musik" },

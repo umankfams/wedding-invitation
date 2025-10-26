@@ -2,7 +2,7 @@
 'use client';
 
 import { useState } from "react";
-import { Card, CardContent } from "@/components/ui/card";
+import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Pagination, PaginationContent, PaginationEllipsis, PaginationItem, PaginationLink, PaginationNext, PaginationPrevious } from "@/components/ui/pagination";
@@ -52,66 +52,52 @@ export default function DesainPage() {
 
   return (
     <Card>
-      <CardContent className="pt-6">
-        <h2 className="text-2xl font-bold mb-4">Pilih Desain Undangan</h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
-          {currentDesigns.map((design) => {
-            const placeholder = PlaceHolderImages.find(p => p.id === design.image);
-            const isSelected = selectedDesign === design.id;
-            return (
-              <Card key={design.id} className={`overflow-hidden relative ${isSelected ? 'ring-2 ring-primary' : ''}`}>
-                <div className="relative">
-                  {placeholder && (
-                    <Image
-                      src={placeholder.imageUrl}
-                      alt={design.name}
-                      width={400}
-                      height={250}
-                      className="w-full h-auto object-cover"
-                      data-ai-hint={placeholder.imageHint}
-                    />
-                  )}
-                  {design.isPremium && <Badge className="absolute top-2 right-2" variant="destructive">Premium</Badge>}
-                   {isSelected && (
-                    <div className="absolute inset-0 bg-black/50 flex items-center justify-center">
-                      <Check className="h-12 w-12 text-white" />
+      <CardHeader>
+        <CardTitle>Pilih Desain Undangan</CardTitle>
+      </CardHeader>
+      <CardContent>
+        <div className="relative h-[500px] overflow-y-auto pr-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {designTemplates.map((design) => {
+              const placeholder = PlaceHolderImages.find(p => p.id === design.image);
+              const isSelected = selectedDesign === design.id;
+              return (
+                <label key={design.id} className="cursor-pointer">
+                  <input
+                    type="radio"
+                    name="selected_theme"
+                    value={design.id}
+                    className="sr-only" // card-input-element
+                    checked={isSelected}
+                    onChange={() => setSelectedDesign(design.id)}
+                  />
+                  <Card className={`overflow-hidden transition-all ${isSelected ? 'ring-2 ring-primary' : 'hover:shadow-md'}`}>
+                    <div className="p-2">
+                      {placeholder && (
+                        <Image
+                          src={placeholder.imageUrl}
+                          alt={design.name}
+                          width={400}
+                          height={250}
+                          className="w-full h-auto object-cover rounded"
+                          data-ai-hint={placeholder.imageHint}
+                        />
+                      )}
+                      {design.isPremium && <Badge className="absolute top-4 right-4" variant="destructive">Premium</Badge>}
                     </div>
-                  )}
-                </div>
-                <CardContent className="p-4">
-                  <h3 className="font-semibold text-lg mb-2">{design.name}</h3>
-                  <Button 
-                    className="w-full" 
-                    onClick={() => setSelectedDesign(design.id)}
-                    variant={isSelected ? "secondary" : "default"}
-                    disabled={isSelected}
-                  >
-                    {isSelected ? 'Terpilih' : 'Pilih Desain'}
-                  </Button>
-                </CardContent>
-              </Card>
-            );
-          })}
+                    <CardFooter className="pt-2 text-center flex-col">
+                      <h4 className="mb-1 font-bold">{design.name}</h4>
+                    </CardFooter>
+                  </Card>
+                </label>
+              );
+            })}
+          </div>
         </div>
-        <Pagination>
-          <PaginationContent>
-            <PaginationItem>
-              <PaginationPrevious href="#" onClick={(e) => { e.preventDefault(); handlePageChange(Math.max(1, currentPage - 1))}} />
-            </PaginationItem>
-            {Array.from({ length: totalPages }, (_, i) => i + 1).map(page => (
-              <PaginationItem key={page}>
-                <PaginationLink href="#" onClick={(e) => { e.preventDefault(); handlePageChange(page)}} isActive={currentPage === page}>
-                  {page}
-                </PaginationLink>
-              </PaginationItem>
-            ))}
-            {totalPages > 5 && <PaginationItem><PaginationEllipsis /></PaginationItem>}
-            <PaginationItem>
-              <PaginationNext href="#" onClick={(e) => { e.preventDefault(); handlePageChange(Math.min(totalPages, currentPage + 1))}} />
-            </PaginationItem>
-          </PaginationContent>
-        </Pagination>
       </CardContent>
+       <CardFooter>
+         <Button className="w-full">Simpan Desain</Button>
+      </CardFooter>
     </Card>
   );
 }

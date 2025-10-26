@@ -4,9 +4,6 @@ import { Card, CardContent, CardHeader, CardTitle, CardFooter } from "@/componen
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2, XCircle } from "lucide-react";
-import { AppSidebar } from "@/components/layout/AppSidebar";
-import { Header } from "@/components/layout/Header";
-import { SidebarProvider, SidebarInset } from "@/components/ui/sidebar";
 
 const features = [
   { name: "Google Maps", diamond: true, silver: true },
@@ -51,7 +48,7 @@ export default function UpgradePage() {
                 <Table>
                 <TableHeader>
                     <TableRow>
-                    <TableHead>Fitur</TableHead>
+                    <TableHead className="w-[40%]">Fitur</TableHead>
                     {packages.map((pkg) => (
                         <TableHead key={pkg.name} className="text-center font-bold">{pkg.name.toUpperCase()}</TableHead>
                     ))}
@@ -61,11 +58,15 @@ export default function UpgradePage() {
                     {features.map((feature) => (
                     <TableRow key={feature.name}>
                         <TableCell className="font-medium">{feature.name}</TableCell>
-                        <TableCell className="text-center flex justify-center">
-                        <FeatureCheck included={feature.diamond} />
+                        <TableCell className="text-center">
+                            <div className="flex justify-center">
+                                <FeatureCheck included={feature.diamond} />
+                            </div>
                         </TableCell>
-                        <TableCell className="text-center flex justify-center">
-                        <FeatureCheck included={feature.silver} />
+                        <TableCell className="text-center">
+                             <div className="flex justify-center">
+                                <FeatureCheck included={feature.silver} />
+                            </div>
                         </TableCell>
                     </TableRow>
                     ))}
@@ -81,18 +82,19 @@ export default function UpgradePage() {
                         ))}
                     </TableRow>
                 </TableBody>
+                <CardFooter className="justify-end gap-4 py-4">
+                  <TableRow>
+                    <TableCell></TableCell>
+                     {packages.map((pkg) => (
+                        <TableCell key={pkg.name} className="text-center">
+                            <Button>Pilih</Button>
+                        </TableCell>
+                    ))}
+                  </TableRow>
+                </CardFooter>
                 </Table>
             </div>
             </CardContent>
-            <CardFooter className="justify-end gap-4">
-                <div className="w-full text-center">
-                </div>
-                    {packages.map((pkg) => (
-                    <div key={pkg.name} className="w-full text-center">
-                            <Button>Pilih</Button>
-                    </div>
-                ))}
-            </CardFooter>
         </Card>
     </div>
   );

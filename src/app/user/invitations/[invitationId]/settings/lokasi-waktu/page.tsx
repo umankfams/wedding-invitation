@@ -1,7 +1,8 @@
 
 'use client';
 
-import { useState } from 'react';
+import { useState, useMemo, useEffect } from 'react';
+import { useParams } from 'next/navigation';
 import { Card, CardHeader, CardTitle, CardContent, CardFooter } from '@/components/ui/card';
 import { Label } from '@/components/ui/label';
 import { Input } from '@/components/ui/input';
@@ -24,6 +25,16 @@ import { Calendar } from '@/components/ui/calendar';
 import { cn } from '@/lib/utils';
 import { format } from 'date-fns';
 import { Badge } from '@/components/ui/badge';
+import nunaRafiData from '@/data/nuna-rafi.json';
+import adiFitriData from '@/data/adi-fitri.json';
+import budiSariData from '@/data/budi-sari.json';
+
+const invitationsData: Record<string, any> = {
+    'nuna-rafi': nunaRafiData,
+    'adi-fitri': adiFitriData,
+    'budi-sari': budiSariData,
+};
+
 
 type EventData = {
   title: string;
@@ -151,24 +162,43 @@ const EventForm = ({ title, eventData, setEventData, isMain = false }: { title: 
 };
 
 export default function LokasiWaktuPage() {
-    const [mainEvent, setMainEvent] = useState<EventData>({
-        title: 'Resepsi',
-        address: 'savsdv vwedsgevwdsgvweds gfwevdsgfewdsgv',
-        locationName: 'ewdegrsdgv',
-        date: new Date('2024-10-26'),
-        startTime: '11:00',
-        endTime: '14:00',
-        isEndTimeSelesai: false,
-        timezone: 'WIB',
-        showEvent: true,
-        showMaps: true,
-    });
+    const params = useParams();
+    const invitationId = params.invitationId as string;
+
+    const invitation = useMemo(() => {
+        return invitationsData[invitationId] || nunaRafiData;
+    }, [invitationId]);
+
+    const initialMainEvent = useMemo(() => {
+        const eventTime = invitation.event.main.time.split(' - ');
+        const isSelesai = eventTime[1]?.toLowerCase() === 'selesai';
+        
+        return {
+            title: invitation.event.main.name || 'Resepsi',
+            address: invitation.event.main.address || '',
+            locationName: '', // This field doesn't exist in the JSON, so default to empty
+            date: invitation.event.targetDate ? new Date(invitation.event.targetDate) : undefined,
+            startTime: isSelesai ? (eventTime[0].replace('Pukul ', '') || '11:00') : (eventTime[0]?.replace('Pukul ', '') || '11:00'),
+            endTime: isSelesai ? '' : (eventTime[1] || '14:00'),
+            isEndTimeSelesai: isSelesai,
+            timezone: 'WIB',
+            showEvent: true,
+            showMaps: true,
+        };
+    }, [invitation]);
+
+    const [mainEvent, setMainEvent] = useState<EventData>(initialMainEvent);
+    
+    useEffect(() => {
+        setMainEvent(initialMainEvent);
+    }, [initialMainEvent]);
+    
 
     const [optionalEvent1, setOptionalEvent1] = useState<EventData>({
         title: 'Akad',
-        address: 'cvadsv',
+        address: '',
         locationName: '',
-        date: new Date('2024-10-11'),
+        date: undefined,
         startTime: '',
         endTime: '',
         isEndTimeSelesai: false,
@@ -189,7 +219,7 @@ export default function LokasiWaktuPage() {
     });
     
     const [optionalEvent3, setOptionalEvent3] = useState<EventData>({
-        title: 'Akad',
+        title: 'Acara Adat',
         address: '',
         locationName: '',
         date: undefined,

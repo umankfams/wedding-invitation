@@ -155,6 +155,12 @@
       "description": "Testimonial avatar 3",
       "imageUrl": "https://images.unsplash.com/photo-1501901609772-df0848060b33?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoYXBweSUyMGNvdXBsZXxlbnwwfHx8fDE3NjEzNTg5NDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "happy couple"
+    },
+    {
+      "id": "empty-box",
+      "description": "Empty box",
+      "imageUrl": "https://images.unsplash.com/photo-1582245224347-1926b4f7a2f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbXB0eSUyMGJveHxlbnwwfHx8fDE3NjE0MzE3NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "empty box"
     }
   ]
 }

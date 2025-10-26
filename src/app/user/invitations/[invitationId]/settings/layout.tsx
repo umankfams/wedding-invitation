@@ -6,14 +6,15 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Icons } from "@/components/icons";
 import Link from 'next/link';
+import { useParams } from 'next/navigation';
 
 export default function SettingsLayout({
   children,
-  params,
 }: {
   children: React.ReactNode;
-  params: { invitationId: string };
 }) {
+  const params = useParams();
+  const invitationId = params.invitationId as string;
 
   // In a real app, you would fetch this data based on the invitationId
   const weddingData = {
@@ -22,7 +23,6 @@ export default function SettingsLayout({
     'budi-sari': { title: 'Budi & Sari', package: 'Bronze' },
   };
 
-  const { invitationId } = params;
   const currentWedding = weddingData[invitationId as keyof typeof weddingData] || { title: 'Wedding', package: 'Free' };
 
 

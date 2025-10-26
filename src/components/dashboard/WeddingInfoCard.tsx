@@ -1,6 +1,7 @@
 
 'use client';
 
+import { useState, useEffect } from 'react';
 import {
   Card,
 } from "@/components/ui/card"
@@ -14,7 +15,12 @@ import { useToast } from "@/hooks/use-toast";
 
 export function WeddingInfoCard({ invitationId, title, currentPackage }: { invitationId: string; title: string; currentPackage: string; }) {
   const { toast } = useToast();
-  const fullLink = typeof window !== 'undefined' ? `${window.location.origin}/${invitationId}` : '';
+  const [fullLink, setFullLink] = useState('');
+
+  useEffect(() => {
+    // This ensures the code runs only on the client, after hydration
+    setFullLink(`${window.location.origin}/${invitationId}`);
+  }, [invitationId]);
 
 
   const copyToClipboard = () => {
@@ -43,7 +49,7 @@ export function WeddingInfoCard({ invitationId, title, currentPackage }: { invit
                     Ubah
                 </Link>
             </Button>
-            <Button variant="outline" size="sm" onClick={copyToClipboard}>
+            <Button variant="outline" size="sm" onClick={copyToClipboard} disabled={!fullLink}>
                 <Icons.copy className="mr-2 h-4 w-4" />
                 Salin link
             </Button>

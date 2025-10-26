@@ -1,10 +1,6 @@
 
-
 'use client';
-
-import { WeddingInfoCard } from "@/components/dashboard/WeddingInfoCard";
 import { SubscriptionNotice } from "@/components/dashboard/SubscriptionNotice";
-import { FeatureGrid } from "@/components/dashboard/FeatureGrid";
 import { WhatsappChat } from "@/components/dashboard/WhatsappChat";
 import { Card, CardHeader, CardTitle, CardContent, CardDescription } from "@/components/ui/card";
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
@@ -25,7 +21,7 @@ export default function DashboardPage() {
     const weddingIllustration = PlaceHolderImages.find((p) => p.id === 'wedding-illustration');
     return (
         <div className="p-4 sm:p-6 lg:p-8 space-y-6">
-            <WeddingInfoCard />
+            
             <SubscriptionNotice />
 
             <Card>
@@ -56,7 +52,7 @@ export default function DashboardPage() {
                             <CardDescription>Akses cepat untuk mengubah setiap bagian dari undangan Kamu.</CardDescription>
                         </CardHeader>
                         <CardContent>
-                            <FeatureGrid />
+                            <p>Navigasi ke halaman pengaturan untuk mengelola detail undangan Anda.</p>
                         </CardContent>
                     </Card>
                 </div>

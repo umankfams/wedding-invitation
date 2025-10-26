@@ -1,7 +1,5 @@
 
 'use client';
-
-import { WeddingInfoCard } from "@/components/dashboard/WeddingInfoCard";
 import { SubscriptionNotice } from "@/components/dashboard/SubscriptionNotice";
 import { FeatureGrid } from "@/components/dashboard/FeatureGrid";
 import { WhatsappChat } from "@/components/dashboard/WhatsappChat";
@@ -24,7 +22,7 @@ export default function DashboardPage() {
     const weddingIllustration = PlaceHolderImages.find((p) => p.id === 'wedding-illustration');
     return (
         <div className="p-4 sm:p-6 lg:p-8 space-y-6">
-            <WeddingInfoCard />
+            
             <SubscriptionNotice />
 
             <Card>

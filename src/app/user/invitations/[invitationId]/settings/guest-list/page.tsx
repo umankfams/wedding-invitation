@@ -2,7 +2,7 @@
 import { Card, CardHeader, CardTitle, CardContent, CardDescription, CardFooter } from "@/components/ui/card";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { Button } from "@/components/ui/button";
-import { MoreHorizontal, PlusCircle } from "lucide-react";
+import { MoreHorizontal, PlusCircle, FileUp } from "lucide-react";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
 import { Badge } from "@/components/ui/badge";
 
@@ -18,10 +18,16 @@ export default function GuestListPage() {
     <div className="space-y-6">
         <div className="flex justify-between items-center">
             <h1 className="text-2xl font-bold font-headline">Daftar Tamu</h1>
-            <Button>
-                <PlusCircle className="mr-2 h-4 w-4" />
-                Tambah Tamu
-            </Button>
+            <div className="flex gap-2">
+                <Button>
+                    <PlusCircle className="mr-2 h-4 w-4" />
+                    Tambah Tamu
+                </Button>
+                <Button variant="outline">
+                    <FileUp className="mr-2 h-4 w-4" />
+                    Import from Excel/CSV
+                </Button>
+            </div>
         </div>
         <Card>
             <CardHeader>
@@ -76,4 +82,3 @@ export default function GuestListPage() {
     </div>
   );
 }
-

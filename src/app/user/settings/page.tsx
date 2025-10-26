@@ -8,7 +8,7 @@ export default function SettingsPage() {
     return (
         
         <div className="space-y-6">
-            <WeddingInfoCard />
+            
             <Card>
                 <CardHeader>
                     <CardTitle>Pengaturan Undangan</CardTitle>

@@ -28,11 +28,7 @@ export default function SettingsLayout({
 
   return (
     <div className="p-4 sm:p-6 lg:p-8 space-y-6">
-        <WeddingInfoCard 
-            invitationId={invitationId}
-            title={currentWedding.title}
-            currentPackage={currentWedding.package}
-        />
+        
          <Card>
             <CardContent className="p-4 flex items-center justify-between">
                 <h1 className="text-2xl font-bold font-headline">Pengaturan</h1>
@@ -44,6 +40,11 @@ export default function SettingsLayout({
                 </Button>
             </CardContent>
         </Card>
+        <WeddingInfoCard 
+            invitationId={invitationId}
+            title={currentWedding.title}
+            currentPackage={currentWedding.package}
+        />
         <div className="mt-6">
             {children}
         </div>

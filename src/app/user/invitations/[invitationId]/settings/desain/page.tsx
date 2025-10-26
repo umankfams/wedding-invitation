@@ -24,18 +24,9 @@ type Design = {
 };
 
 const designTemplates: Design[] = [
-  { id: 'template-1', name: "Elegant Floral", image: "elegant-floral", imageHint: "elegant floral" },
-  { id: 'template-2', name: "Modern Minimalist", image: "modern-minimalist", imageHint: "modern minimalist", isPremium: true },
-  { id: 'template-3', name: "Rustic Charm", image: "rustic-charm", imageHint: "rustic charm" },
-  { id: 'template-4', name: "Vintage Classic", image: "vintage-classic", imageHint: "vintage classic" },
-  { id: 'template-5', name: "Bohemian Dream", image: "bohemian-dream", imageHint: "bohemian dream", isPremium: true },
-  { id: 'template-6', name: "Tropical Paradise", image: "tropical-paradise", imageHint: "tropical paradise" },
-  { id: 'template-7', name: "Art Deco", image: "art-deco", imageHint: "art deco" },
-  { id: 'template-8', name: "Nautical Navy", image: "nautical-navy", imageHint: "nautical navy" },
-  { id: 'template-9', name: "Garden Party", image: "garden-party", imageHint: "garden party", isPremium: true },
-  { id: 'template-10', name: "Fairytale Romance", image: "fairytale-romance", imageHint: "fairytale romance" },
-  { id: 'template-11', name: "Urban Chic", image: "urban-chic", imageHint: "urban chic" },
-  { id: 'template-12', name: "Gatsby Glamour", image: "gatsby-glamour", imageHint: "gatsby glamour", isPremium: true },
+  { id: 'elegant-floral', name: "Elegant Floral", image: "elegant-floral", imageHint: "elegant floral" },
+  { id: 'rustic-charm', name: "Rustic Charm", image: "rustic-charm", imageHint: "rustic charm" },
+  { id: 'modern-minimalist', name: "Modern Minimalist", image: "modern-minimalist", imageHint: "modern minimalist", isPremium: true },
 ];
 
 const SettingSwitch = ({ id, label, description, defaultChecked }: { id: string, label: string, description: string, defaultChecked?: boolean }) => (
@@ -67,7 +58,7 @@ const SettingSelect = ({ id, label, description, children, defaultValue }: { id:
 
 
 export default function DesainPage() {
-  const [selectedDesign, setSelectedDesign] = useState('template-1');
+  const [selectedDesign, setSelectedDesign] = useState('elegant-floral');
   const [coverImage, setCoverImage] = useState<string>('https://placehold.co/100x100/e2e8f0/e2e8f0');
   const coverImageRef = useRef<HTMLInputElement>(null);
 
@@ -122,7 +113,6 @@ export default function DesainPage() {
                 <CardTitle>Pilih Desain Undangan</CardTitle>
             </CardHeader>
             <CardContent>
-                <div className="relative h-[500px] overflow-y-auto pr-4">
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
                     {designTemplates.map((design) => {
                     const placeholder = PlaceHolderImages.find(p => p.id === design.image);
@@ -158,7 +148,6 @@ export default function DesainPage() {
                         </label>
                     );
                     })}
-                </div>
                 </div>
             </CardContent>
         </Card>

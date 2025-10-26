@@ -20,11 +20,6 @@ export default function SettingsLayout({
 
   return (
         <div className="p-4 sm:p-6 lg:p-8">
-            <WeddingInfoCard 
-                invitationId={params.invitationId} 
-                title={isNunaRafi ? "Nuna & Rafi" : "Another Wedding"}
-                currentPackage={isNunaRafi ? "Diamond" : "Free"}
-            />
             <Card>
                 <CardContent className="p-4 flex items-center justify-between">
                     <h1 className="text-2xl font-bold font-headline">Pengaturan</h1>
@@ -36,6 +31,11 @@ export default function SettingsLayout({
                     </Button>
                 </CardContent>
             </Card>
+            <WeddingInfoCard 
+                invitationId={params.invitationId} 
+                title={isNunaRafi ? "Nuna & Rafi" : "Another Wedding"}
+                currentPackage={isNunaRafi ? "Diamond" : "Free"}
+            />
             <div className="mt-6">
                 {children}
             </div>

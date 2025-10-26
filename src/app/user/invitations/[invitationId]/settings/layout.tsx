@@ -22,13 +22,14 @@ export default function SettingsLayout({
     'budi-sari': { title: 'Budi & Sari', package: 'Bronze' },
   };
 
-  const currentWedding = weddingData[params.invitationId as keyof typeof weddingData] || { title: 'Wedding', package: 'Free' };
+  const { invitationId } = params;
+  const currentWedding = weddingData[invitationId as keyof typeof weddingData] || { title: 'Wedding', package: 'Free' };
 
 
   return (
     <div className="p-4 sm:p-6 lg:p-8 space-y-6">
         <WeddingInfoCard 
-            invitationId={params.invitationId}
+            invitationId={invitationId}
             title={currentWedding.title}
             currentPackage={currentWedding.package}
         />

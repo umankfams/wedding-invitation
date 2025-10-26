@@ -16,7 +16,6 @@ interface Feature {
 }
 
 const features: Feature[] = [
-  { title: "Profile", icon: Icons.user, href: "/profile" },
   { title: "Mempelai", icon: Icons.brideGroom, href: "/mempelai" },
   { title: "Lokasi & Waktu", icon: Icons.location, href: "/lokasi-waktu", isNew: true },
   { title: "Daftar Tamu", icon: Icons.users, href: "/guest-list", isNew: true },

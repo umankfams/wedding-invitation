@@ -16,6 +16,7 @@ import { cn } from "@/lib/utils";
 
 const menuItems = [
   { href: "/user/home", label: "Beranda", icon: Icons.home },
+  { href: "/user/profile", label: "Profil", icon: Icons.user },
   { href: "/user/invitations/nuna-rafi/settings", label: "Pengaturan", icon: Icons.settings, matchStartsWith: "/user/invitations" },
   { href: "/user/gifts", label: "Amplop Masuk", icon: Icons.shoppingBag },
   { href: "/user/upgrade", label: "Upgrade Undangan", icon: Icons.shoppingCart },

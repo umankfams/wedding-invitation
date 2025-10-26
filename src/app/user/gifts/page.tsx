@@ -5,8 +5,6 @@ import { SubscriptionNotice } from "@/components/dashboard/SubscriptionNotice";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Icons } from "@/components/icons";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
-import Image from "next/image";
 
 const StatCard = ({ title, value, icon, action }: { title: string, value: string, icon: React.ReactNode, action?: React.ReactNode }) => (
     <Card>
@@ -21,8 +19,29 @@ const StatCard = ({ title, value, icon, action }: { title: string, value: string
     </Card>
 );
 
+const EmptyBoxIcon = (props: React.SVGProps<SVGSVGElement>) => (
+    <svg 
+        {...props}
+        xmlns="http://www.w3.org/2000/svg" 
+        width="24" 
+        height="24" 
+        viewBox="0 0 24 24" 
+        fill="none" 
+        stroke="currentColor" 
+        strokeWidth="1.5" 
+        strokeLinecap="round" 
+        strokeLinejoin="round"
+    >
+        <path d="M21 10h-2.1c-.5-3.8-3.9-6.9-7.9-6.9S3.6 6.2 3.1 10H1"/>
+        <path d="M21 10v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V10"/>
+        <path d="m16 5-4-4-4 4"/>
+        <path d="M12 10v12"/>
+        <path d="M12 16.5h0"/>
+        <path d="M12 22h0"/>
+    </svg>
+);
+
 export default function GiftsPage() {
-    const emptyBoxImage = PlaceHolderImages.find(p => p.id === 'empty-box');
 
     return (
         <div className="p-4 sm:p-6 lg:p-8 space-y-6">
@@ -47,7 +66,7 @@ export default function GiftsPage() {
                     <CardTitle>Amplop yang masuk</CardTitle>
                 </CardHeader>
                 <CardContent className="flex flex-col items-center justify-center text-center py-16">
-                    {emptyBoxImage && <Image src={emptyBoxImage.imageUrl} alt="No gifts yet" width={120} height={120} className="mb-4" data-ai-hint={emptyBoxImage.imageHint} />}
+                    <EmptyBoxIcon className="w-24 h-24 text-muted-foreground mb-4" />
                     <p className="text-muted-foreground">Belum ada amplop masuk nih...</p>
                 </CardContent>
             </Card>

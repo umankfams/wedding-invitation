@@ -10,10 +10,10 @@ const features = [
   { name: "Amplop Digital", diamond: true, silver: true },
   { name: "Countdown Acara", diamond: true, silver: true },
   { name: "Custom Sub-Domain", diamond: true, silver: true },
-  { name: "Buku Tamu", diamond: true, silver: true },
-  { name: "Galeri Foto", diamond: true, silver: true },
-  { name: "Undangan Dengan Nama Tamu", diamond: true, silver: true },
-  { name: "Template share ke Whatsapp", diamond: true, silver: true },
+  { name: "Buku Tamu", diamond: true, silver: false },
+  { name: "Galeri Foto", diamond: true, silver: false },
+  { name: "Undangan Dengan Nama Tamu", diamond: true, silver: false },
+  { name: "Template share ke Whatsapp", diamond: true, silver: false },
   { name: "Background Music", diamond: true, silver: true },
 ];
 
@@ -78,20 +78,20 @@ export default function UpgradePage() {
                         ))}
                     </TableRow>
                 </TableBody>
+                <TableFooter>
+                  <TableRow>
+                    <TableCell></TableCell>
+                     {packages.map((pkg) => (
+                        <TableCell key={pkg.name} className="text-center">
+                            <Button>Pilih</Button>
+                        </TableCell>
+                    ))}
+                  </TableRow>
+                </TableFooter>
                 </Table>
             </div>
             </CardContent>
-            <CardFooter className="justify-end gap-4">
-                <div className="w-full text-center">
-                </div>
-                    {packages.map((pkg) => (
-                    <div key={pkg.name} className="w-full text-center">
-                            <Button>Pilih</Button>
-                    </div>
-                ))}
-            </CardFooter>
         </Card>
     </div>
   );
 }
-
